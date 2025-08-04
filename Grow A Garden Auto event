@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/dfdfdghgt/Grow-a-Garden-Auto-event-/refs/heads/main/Grow%20a%20Garden%20Auto%20event"))();
